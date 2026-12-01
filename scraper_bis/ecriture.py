@@ -9,7 +9,7 @@ Règles :
   seulement proposée (AttributProvenance) et la fiche repasse « à vérifier ».
 - statut (active / discontinued) et années suivent le site ; l'image n'est remplie que
   si la fiche n'en a pas (une image choisie dans l'admin n'est jamais remplacée).
-- machine nouvelle d'avant 2000 (année du modèle ou fin de production) → créée avec
+- machine nouvelle d'avant 2010 (année du modèle ou fin de production) → créée avec
   disponibleConcess = false : ce n'est plus du matériel neuf. Seule la création en décide ; une
   mise à jour ne touche jamais disponibleConcess, pour respecter un choix fait dans l'admin.
 - catégorie : sous-catégorie « parent__enfant » quand le site en donne une, comme
@@ -59,14 +59,14 @@ def _annee(v: str) -> int | None:
     return n if 1900 <= n <= 2100 else None
 
 
-SEUIL_ANCIEN = 2000  # avant cette année, une machine n'est plus vendue en neuf
+SEUIL_ANCIEN = 2010  # avant cette année, une machine n'est plus vendue en neuf
 
 
 def est_ancienne(b) -> bool:
-    """Modèle d'avant 2000 : année du modèle (specs.annee) ou fin de production.
+    """Modèle d'avant 2010 : année du modèle (specs.annee) ou fin de production.
 
     L'année de début (anneeDebut) n'est volontairement pas utilisée : un modèle lancé
-    avant 2000 peut rester au catalogue et se vendre encore en neuf.
+    avant 2010 peut rester au catalogue et se vendre encore en neuf.
     """
     specs = b.specs if isinstance(b.specs, dict) else {}
     for valeur in (specs.get("annee"), b.annee_fin):

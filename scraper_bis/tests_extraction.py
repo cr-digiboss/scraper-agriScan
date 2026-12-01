@@ -107,11 +107,13 @@ def verifier_anciennes():
     assert est_ancienne(fiche({"annee": "1989-1995"}))
     assert est_ancienne(fiche({"annee": 1999}))
     assert est_ancienne(fiche(annee_fin="1998"))
-    assert not est_ancienne(fiche({"annee": "2000"}))
+    assert est_ancienne(fiche({"annee": "2005"}))
+    assert est_ancienne(fiche({"annee": "2009"}))
+    assert not est_ancienne(fiche({"annee": "2010"}))
     assert not est_ancienne(fiche({"annee": "2023"}))
     assert not est_ancienne(fiche({"annee": "n/a"}))
     assert not est_ancienne(fiche())
-    # Lancé avant 2000 mais encore au catalogue : reste du neuf.
+    # Lancé avant 2010 mais encore au catalogue : reste du neuf.
     assert not est_ancienne(fiche(annee_debut="1995"))
     assert not est_ancienne(fiche({"annee": ""}, annee_debut="1995"))
 
