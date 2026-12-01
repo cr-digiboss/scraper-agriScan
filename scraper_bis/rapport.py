@@ -123,6 +123,7 @@ def ecrire_sorties(
             f"| Erreurs | {c.get('erreur', 0)} |",
             f"| Colonnes remplies | {c.get('colonnes_ecrites', 0)} |",
             f"| Valeurs seulement proposées (champ déjà validé) | {c.get('valeurs_proposees', 0)} |",
+            f"| Machines anciennes créées hors neuf (avant 2000) | {c.get('anciennes_hors_neuf', 0)} |",
             "",
         ]
         if ecriture["non_classees"]:

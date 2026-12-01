@@ -1,5 +1,6 @@
 """Tests de l'extraction (sans réseau ni base) : python -m scraper_bis.tests_extraction"""
 
+from .ecriture import est_ancienne
 from .extraction import dedoublonner, extraire, separer_variantes
 from .modele import FicheBrute
 from .unites import valeurs
@@ -97,7 +98,26 @@ def verifier_extraction():
     assert famille("Protection des cultures") == "PROTECTION_CULTURES" and famille("Semis") == "SEMIS_PLANTATION"
 
 
+def verifier_anciennes():
+    def fiche(specs=None, annee_debut="", annee_fin=""):
+        return FicheBrute("M", "n", "Tracteurs", specs if specs is not None else {},
+                          annee_debut=annee_debut, annee_fin=annee_fin)
+
+    assert est_ancienne(fiche({"annee": "1993"}))
+    assert est_ancienne(fiche({"annee": "1989-1995"}))
+    assert est_ancienne(fiche({"annee": 1999}))
+    assert est_ancienne(fiche(annee_fin="1998"))
+    assert not est_ancienne(fiche({"annee": "2000"}))
+    assert not est_ancienne(fiche({"annee": "2023"}))
+    assert not est_ancienne(fiche({"annee": "n/a"}))
+    assert not est_ancienne(fiche())
+    # Lancé avant 2000 mais encore au catalogue : reste du neuf.
+    assert not est_ancienne(fiche(annee_debut="1995"))
+    assert not est_ancienne(fiche({"annee": ""}, annee_debut="1995"))
+
+
 if __name__ == "__main__":
     verifier_unites()
     verifier_extraction()
+    verifier_anciennes()
     print("Tous les tests passent.")

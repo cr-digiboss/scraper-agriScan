@@ -9,6 +9,9 @@ Règles :
   seulement proposée (AttributProvenance) et la fiche repasse « à vérifier ».
 - statut (active / discontinued) et années suivent le site ; l'image n'est remplie que
   si la fiche n'en a pas (une image choisie dans l'admin n'est jamais remplacée).
+- machine nouvelle d'avant 2000 (année du modèle ou fin de production) → créée avec
+  disponibleConcess = false : ce n'est plus du matériel neuf. Seule la création en décide ; une
+  mise à jour ne touche jamais disponibleConcess, pour respecter un choix fait dans l'admin.
 - catégorie : sous-catégorie « parent__enfant » quand le site en donne une, comme
   trouverOuCreerCategorie() côté site et la migration v2.
 """
@@ -54,6 +57,23 @@ def _annee(v: str) -> int | None:
     except ValueError:
         return None
     return n if 1900 <= n <= 2100 else None
+
+
+SEUIL_ANCIEN = 2000  # avant cette année, une machine n'est plus vendue en neuf
+
+
+def est_ancienne(b) -> bool:
+    """Modèle d'avant 2000 : année du modèle (specs.annee) ou fin de production.
+
+    L'année de début (anneeDebut) n'est volontairement pas utilisée : un modèle lancé
+    avant 2000 peut rester au catalogue et se vendre encore en neuf.
+    """
+    specs = b.specs if isinstance(b.specs, dict) else {}
+    for valeur in (specs.get("annee"), b.annee_fin):
+        annee = _annee(valeur) if valeur not in (None, "") else None
+        if annee is not None and annee < SEUIL_ANCIEN:
+            return True
+    return False
 
 
 class Ecriture:
@@ -175,18 +195,22 @@ class Ecriture:
         )
         row = cur.fetchone()
         nouvelle = row is None
+        ancienne = est_ancienne(b)
         if nouvelle:
             cur.execute(
                 'INSERT INTO "Machine" (id, "constructeurId", "categorieId", name, variant, range, description, '
                 '"imageUrl", "videoUrl", "sourceUrl", specs, statut, "anneeDebut", "anneeFin", "statutValidation", '
-                '"createdAt", "updatedAt") '
+                '"disponibleConcess", "createdAt", "updatedAt") '
                 "VALUES (gen_random_uuid()::text, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, "
-                '%s::"StatutMachine", %s, %s, %s::"StatutValidation", now(), now()) RETURNING id, "statutValidation"',
+                '%s::"StatutMachine", %s, %s, %s::"StatutValidation", %s, now(), now()) '
+                'RETURNING id, "statutValidation"',
                 (constructeur_id, categorie_id, b.nom, b.variante or "", b.gamme or None, b.description or None,
                  b.image_url or None, b.video_url or None, b.source_url or None,
                  json.dumps(b.specs, ensure_ascii=False), statut, _annee(b.annee_debut), _annee(b.annee_fin),
-                 a_verifier),
+                 a_verifier, not ancienne),
             )
+            if ancienne:
+                self.compteurs["anciennes_hors_neuf"] += 1
             row = cur.fetchone()
         machine_id, statut_validation = row
 
