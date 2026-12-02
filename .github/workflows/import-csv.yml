@@ -1,0 +1,104 @@
+name: Import CSV (catalogue Belgique)
+
+# Lancement manuel uniquement : onglet Actions → « Import CSV (catalogue Belgique) » → Run workflow.
+# Convertit le tableau CSV (import/catalogue-belgique.csv par défaut) et, si demandé, l'écrit en base.
+# Par défaut : aucune écriture, seulement le rapport. Les machines déjà en base ne sont jamais modifiées
+# (--nouveaux-seulement). La base de production n'est utilisée que si « production » est cochée.
+on:
+  workflow_dispatch:
+    inputs:
+      fichier:
+        description: "Chemin du CSV dans le dépôt"
+        default: "import/catalogue-belgique.csv"
+        required: true
+      ecrire:
+        description: "Écrire en base (DEV par défaut, voir « production »)"
+        type: boolean
+        default: false
+      prod:
+        description: "Écrire dans la base de PRODUCTION (demande « ecrire »)"
+        type: boolean
+        default: false
+      qdrant:
+        description: "Indexer les nouvelles machines dans Qdrant (demande « production »)"
+        type: boolean
+        default: false
+      garder_marques_scrapees:
+        description: "Importer aussi les marques déjà collectées par le scraper (risque de doublons)"
+        type: boolean
+        default: false
+
+# Jamais en même temps que les autres scrapers
+concurrency:
+  group: scraper-agriscan
+  cancel-in-progress: false
+
+jobs:
+  import-csv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install -r requirements.txt
+
+      - name: Tests
+        run: python -m scraper_bis.tests_extraction
+
+      - name: Vérifier les options et le fichier
+        env:
+          FICHIER: ${{ inputs.fichier }}
+          ECRIRE: ${{ inputs.ecrire }}
+          PROD: ${{ inputs.prod }}
+          QDRANT: ${{ inputs.qdrant }}
+        run: |
+          if [ ! -f "$FICHIER" ]; then echo "::error::Fichier introuvable dans le dépôt : $FICHIER"; exit 1; fi
+          if [ "$PROD" = "true" ] && [ "$ECRIRE" != "true" ]; then echo "::error::« production » demande aussi « ecrire »."; exit 1; fi
+          if [ "$QDRANT" = "true" ] && [ "$PROD" != "true" ]; then echo "::error::« qdrant » demande « production » (la collection Qdrant est celle de la production)."; exit 1; fi
+          if [ "$ECRIRE" != "true" ]; then echo "Simulation : aucune écriture en base."; elif [ "$PROD" = "true" ]; then echo "::warning::Écriture dans la base de PRODUCTION."; else echo "Écriture dans la base de DEV."; fi
+
+      - name: Conversion, extraction et écriture
+        env:
+          FICHIER: ${{ inputs.fichier }}
+          ECRIRE: ${{ inputs.ecrire }}
+          PROD: ${{ inputs.prod }}
+          QDRANT: ${{ inputs.qdrant }}
+          GARDER: ${{ inputs.garder_marques_scrapees }}
+          # Chaque secret n'est transmis que si l'option correspondante est cochée.
+          DATABASE_URL_DEV: ${{ inputs.ecrire && inputs.prod != true && secrets.DATABASE_URL_DEV || '' }}
+          DATABASE_URL: ${{ inputs.ecrire && inputs.prod && secrets.DATABASE_URL || '' }}
+          QDRANT_URL: ${{ inputs.qdrant && secrets.QDRANT_URL || '' }}
+          QDRANT_API_KEY: ${{ inputs.qdrant && secrets.QDRANT_API_KEY || '' }}
+          QDRANT_COLLECTION: ${{ inputs.qdrant && secrets.QDRANT_COLLECTION || '' }}
+          MISTRAL_API_KEY: ${{ inputs.qdrant && secrets.MISTRAL_API_KEY || '' }}
+        run: |
+          args=(--depuis-csv "$FICHIER" --nouveaux-seulement)
+          if [ "$GARDER" = "true" ]; then args+=(--garder-marques-scrapees); fi
+          if [ "$ECRIRE" = "true" ]; then args+=(--ecrire); fi
+          if [ "$PROD" = "true" ]; then args+=(--prod); fi
+          if [ "$QDRANT" = "true" ]; then args+=(--qdrant); fi
+          python -m scraper_bis "${args[@]}"
+
+      - name: Rapports dans le résumé de l'exécution
+        if: always()
+        run: |
+          dossier=$(ls -dt sortie/*/ 2>/dev/null | head -1)
+          if [ -n "$dossier" ]; then
+            [ -f "${dossier}conversion_csv.md" ] && cat "${dossier}conversion_csv.md" >> "$GITHUB_STEP_SUMMARY"
+            [ -f "${dossier}rapport.md" ] && cat "${dossier}rapport.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Aucun rapport produit." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Fichiers de sortie
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: import-csv-sortie
+          path: sortie/
+          retention-days: 14
+          if-no-files-found: ignore
