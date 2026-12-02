@@ -116,6 +116,14 @@ def verifier_anciennes():
     assert not est_ancienne(fiche({"annee": "2009 – 2013"}))
     assert not est_ancienne(fiche({"annee": "de 2009 à 2013"}))
     assert not est_ancienne(fiche({"annee": "2009/2010"}))
+    # Production en cours : jamais ancien, quelle que soit l'année de début
+    assert not est_ancienne(fiche({"annee": "2005 – aujourd'hui"}))
+    assert not est_ancienne(fiche({"annee": "2005 – aujourd\u2019hui"}))
+    assert not est_ancienne(fiche({"annee": "1989 – aujourd'hui (selon modèle)"}))
+    assert not est_ancienne(fiche({"annee": "2000 – aujourd'hui (versions successives)"}))
+    assert not est_ancienne(fiche({"annee": "2003 - present"}))
+    assert not est_ancienne(fiche({"annee": "2004 – en cours"}))
+    assert est_ancienne(fiche({"annee": "2003 – 2008"}))
     # Fin de production
     assert est_ancienne(fiche(annee_fin="1998"))
     assert not est_ancienne(fiche(annee_fin="2015"))
