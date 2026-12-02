@@ -1,0 +1,310 @@
+﻿N°,Catégorie,Marque,Modèle,Puissance (ch),Années de production,Moteur,Transmission / système,Caractéristiques clés,Origine de la marque,Lien avec la Belgique / remarque
+1,Tracteur,Deutz-Fahr,4070E,65,2015 – aujourd'hui,"FARMotion 2,9 L, 3 cyl.",Mécanique 12x12,Tracteur simple et économique,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+2,Tracteur,Deutz-Fahr,4080E,75,2015 – aujourd'hui,"FARMotion 2,9 L, 3 cyl.",Mécanique 12x12,Tracteur simple et économique,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+3,Tracteur,Deutz-Fahr,5080D Keyline,75,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Mécanique 30x15,Utilitaire élevage,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+4,Tracteur,Deutz-Fahr,5090D Keyline,88,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Mécanique 30x15,Utilitaire élevage,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+5,Tracteur,Deutz-Fahr,5100D Keyline,97,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Mécanique 30x15,Utilitaire élevage,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+6,Tracteur,Deutz-Fahr,5095,95,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Powershift 3 rapports / RVShift,"Polyvalent, cabine 4 montants",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+7,Tracteur,Deutz-Fahr,5105,102,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Powershift 3 rapports / RVShift,"Polyvalent, cabine 4 montants",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+8,Tracteur,Deutz-Fahr,5115,113,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Powershift 3 rapports / RVShift,"Polyvalent, cabine 4 montants",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+9,Tracteur,Deutz-Fahr,5125,126,2019 – aujourd'hui,"FARMotion 3,8 L, 4 cyl.",Powershift 3 rapports / RVShift,"Polyvalent, cabine 4 montants",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+10,Tracteur,Deutz-Fahr,5090 DF TTV,88,2018 – aujourd'hui,"FARMotion 3,8 L",TTV (CVT),Version fruitière/étroite,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+11,Tracteur,Deutz-Fahr,6115C,116,2016 – aujourd'hui,"Deutz TCD 3,6 L, 4 cyl.",PowerShift / RVShift / TTV,Série 6 compacte,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+12,Tracteur,Deutz-Fahr,6125C,126,2016 – aujourd'hui,"Deutz TCD 3,6 L, 4 cyl.",PowerShift / RVShift / TTV,Série 6 compacte,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+13,Tracteur,Deutz-Fahr,6135C,136,2016 – aujourd'hui,"Deutz TCD 3,6 L, 4 cyl.",PowerShift / RVShift / TTV,Série 6 compacte,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+14,Tracteur,Deutz-Fahr,6130.4,136,2013 – aujourd'hui,"Deutz TCD 4,1 L, 4 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 4 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+15,Tracteur,Deutz-Fahr,6140.4,143,2013 – aujourd'hui,"Deutz TCD 4,1 L, 4 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 4 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+16,Tracteur,Deutz-Fahr,6150.4,156,2013 – aujourd'hui,"Deutz TCD 4,1 L, 4 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 4 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+17,Tracteur,Deutz-Fahr,6165,156,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+18,Tracteur,Deutz-Fahr,6175,171,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+19,Tracteur,Deutz-Fahr,6180 TTV,176,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+20,Tracteur,Deutz-Fahr,6185,183,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+21,Tracteur,Deutz-Fahr,6190 TTV,186,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+22,Tracteur,Deutz-Fahr,6205,201,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+23,Tracteur,Deutz-Fahr,6215,212,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+24,Tracteur,Deutz-Fahr,6230,226,2013 – aujourd'hui,"Deutz TCD 6,1 L, 6 cyl.",PowerShift / RVShift / TTV (CVT),"Série 6, 6 cylindres",Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+25,Tracteur,Deutz-Fahr,7250 TTV,247,2014 – aujourd'hui,"Deutz TCD 7,8 L",TTV (CVT),Puissance élevée,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+26,Tracteur,Deutz-Fahr,8280 TTV,287,2020 – aujourd'hui,"Deutz TCD 7,8 L",ZF TTV (CVT),Gros tracteur,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+27,Tracteur,Deutz-Fahr,9340 TTV,336,2015 – aujourd'hui,"Deutz TCD 7,8 L",ZF TTV (CVT),Le plus puissant de la marque,Allemagne / Italie (groupe SDF),"N°4 des ventes de tracteurs en Belgique (11,4 % en 2024)"
+28,Moissonneuse-batteuse,Deutz-Fahr,C6205 TS,env. 250,2015 – aujourd'hui,"Deutz TCD 6,1 / 7,8 L",Secoueurs (5 ou 6) + séparateur (TS),Trémie 7 000 à 11 000 L,Allemagne / Italie (groupe SDF),
+29,Moissonneuse-batteuse,Deutz-Fahr,C7206 TS,env. 313,2015 – aujourd'hui,"Deutz TCD 6,1 / 7,8 L",Secoueurs (5 ou 6) + séparateur (TS),Trémie 7 000 à 11 000 L,Allemagne / Italie (groupe SDF),
+30,Moissonneuse-batteuse,Deutz-Fahr,C9306 TS,env. 395,2015 – aujourd'hui,"Deutz TCD 6,1 / 7,8 L",Secoueurs (5 ou 6) + séparateur (TS),Trémie 7 000 à 11 000 L,Allemagne / Italie (groupe SDF),
+31,Télescopique agricole,Manitou,MLT 420 H,50,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 2 t, levage 4 m, compact",France,Leader du télescopique agricole en Europe
+32,Télescopique agricole,Manitou,MLT 625-75 H,75,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 2,5 t, levage 6 m",France,Leader du télescopique agricole en Europe
+33,Télescopique agricole,Manitou,MLT 630-115 V CP,115,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 3 t, levage 6 m",France,Leader du télescopique agricole en Europe
+34,Télescopique agricole,Manitou,MLT 635-130 PS+,130,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 3,5 t, levage 6 m",France,Leader du télescopique agricole en Europe
+35,Télescopique agricole,Manitou,MLT 635-140 V+,140,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 3,5 t, levage 6 m",France,Leader du télescopique agricole en Europe
+36,Télescopique agricole,Manitou,MLT 733-115 LSU,115,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 3,3 t, levage 7 m",France,Leader du télescopique agricole en Europe
+37,Télescopique agricole,Manitou,MLT 737-130 PS+,130,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 3,7 t, levage 7 m",France,Leader du télescopique agricole en Europe
+38,Télescopique agricole,Manitou,MLT 741-140 V+,140,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 4,1 t, levage 7 m",France,Leader du télescopique agricole en Europe
+39,Télescopique agricole,Manitou,MLT 840-137 PS,137,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 4 t, levage 8 m",France,Leader du télescopique agricole en Europe
+40,Télescopique agricole,Manitou,MLT 841-145 PS+,145,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 4,1 t, levage 8 m",France,Leader du télescopique agricole en Europe
+41,Télescopique agricole,Manitou,MLT 940-140 V+,140,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 4 t, levage 9 m",France,Leader du télescopique agricole en Europe
+42,Télescopique agricole,Manitou,MLT 961-160 V+,160,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 6 t, levage 9 m",France,Leader du télescopique agricole en Europe
+43,Télescopique agricole,Manitou,MLT 1040-145 PS+,145,2021 – aujourd'hui (gamme NewAg),"Deutz / Kohler, 4 cyl.","PS = powershift, V = CVT M-Vario Plus, H = hydrostatique","Capacité 4 t, levage 10 m",France,Leader du télescopique agricole en Europe
+44,Chargeur articulé,Manitou,MLA 4-50 H,50,2015 – aujourd'hui,Deutz / Kohler,Hydrostatique / CVT,"Capacité 1,8 t",France,
+45,Chargeur articulé,Manitou,MLA 5-60 H,60,2015 – aujourd'hui,Deutz / Kohler,Hydrostatique / CVT,"Capacité 2,2 t",France,
+46,Chargeur articulé,Manitou,MLA 6-60 H,60,2015 – aujourd'hui,Deutz / Kohler,Hydrostatique / CVT,"Capacité 2,6 t",France,
+47,Chargeur articulé,Manitou,MLA-T 516-75 H,75,2015 – aujourd'hui,Deutz / Kohler,Hydrostatique / CVT,"Chargeur articulé télescopique, levage 5 m",France,
+48,Chargeur articulé,Manitou,MLA-T 533-145 V+,145,2015 – aujourd'hui,Deutz / Kohler,Hydrostatique / CVT,"Capacité 3,3 t, levage 5 m",France,
+49,Mini-chargeuse,Manitou,1650 R,env. 60,2012 – aujourd'hui,Yanmar / Kubota / Deutz,Hydrostatique,Chargeuse compacte (skid-steer),France,
+50,Mini-chargeuse,Manitou,2600 R,env. 74,2012 – aujourd'hui,Yanmar / Kubota / Deutz,Hydrostatique,Chargeuse compacte (skid-steer),France,
+51,Mini-chargeuse,Manitou,3300 V,env. 100,2012 – aujourd'hui,Yanmar / Kubota / Deutz,Hydrostatique,Chargeuse compacte (skid-steer),France,
+52,Mini-chargeuse,Manitou,ULM 412 H,env. 26 (à vérifier),2012 – aujourd'hui,Yanmar / Kubota / Deutz,Hydrostatique,Chargeuse compacte (skid-steer),France,
+53,Télescopique BTP,Manitou,MT 625 H,75,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Capacité 2,5 t, levage 6 m",France,Aussi utilisés en exploitation
+54,Télescopique BTP,Manitou,MT 733 Easy,75,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Capacité 3,3 t, levage 7 m",France,Aussi utilisés en exploitation
+55,Télescopique BTP,Manitou,MT 1135,100,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Capacité 3,5 t, levage 11 m",France,Aussi utilisés en exploitation
+56,Télescopique BTP,Manitou,MT 1440,100,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Capacité 4 t, levage 14 m",France,Aussi utilisés en exploitation
+57,Télescopique BTP,Manitou,MT 1840,100,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Capacité 4 t, levage 18 m",France,Aussi utilisés en exploitation
+58,Télescopique BTP,Manitou,MRT 2150+ Privilege,100,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Rotatif, capacité 5 t, levage 21 m",France,Aussi utilisés en exploitation
+59,Télescopique BTP,Manitou,MRT 2470,100,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,"Rotatif, capacité 7 t, levage 24 m",France,Aussi utilisés en exploitation
+60,Télescopique BTP,Manitou,MC 30 (chariot tout-terrain),env. 60,2010 – aujourd'hui,Deutz / Perkins,Hydrostatique / Powershift,Capacité 3 t,France,Aussi utilisés en exploitation
+61,Arracheuse automotrice,Dewulf,Kwatro Gen3,env. 500 (à vérifier),1989 – aujourd'hui (selon modèle),Volvo Penta / Mercedes,Automotrice,"4 rangs, chenilles",Belgique (Roeselare),"Marque belge, spécialiste pomme de terre et légumes"
+62,Arracheuse automotrice,Dewulf,Enduro,env. 460 (à vérifier),1989 – aujourd'hui (selon modèle),Volvo Penta / Mercedes,Automotrice,"4 rangs, 6 roues",Belgique (Roeselare),"Marque belge, spécialiste pomme de terre et légumes"
+63,Arracheuse automotrice,Dewulf,R3060,env. 300 (à vérifier),1989 – aujourd'hui (selon modèle),Volvo Penta / Mercedes,Automotrice,"2 rangs, 3 roues, col de cygne",Belgique (Roeselare),"Marque belge, spécialiste pomme de terre et légumes"
+64,Arracheuse automotrice,Dewulf,RF3060,env. 300 (à vérifier),1989 – aujourd'hui (selon modèle),Volvo Penta / Mercedes,Automotrice,"2 rangs, déterrage modulé",Belgique (Roeselare),"Marque belge, spécialiste pomme de terre et légumes"
+65,Arracheuse automotrice,Dewulf,ZKIV,à vérifier,1989 – aujourd'hui (selon modèle),Volvo Penta / Mercedes,Automotrice,Arracheuse par préhension 4 rangs (carottes),Belgique (Roeselare),"Marque belge, spécialiste pomme de terre et légumes"
+66,Planteuse,Dewulf,Certa 40 Integral,Tracteur env. 150 ch (à vérifier),2025 – aujourd'hui,— (portée),—,"4 rangs, herse rotative Lemken intégrée",Belgique (Roeselare),"Marque belge, spécialiste pomme de terre et légumes"
+67,Tonne à lisier,Joskin,Modulo2 5000 ME,Tracteur env. 80 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,5 000 L,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+68,Tonne à lisier,Joskin,Modulo2 8400 ME,Tracteur env. 110 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,8 400 L,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+69,Tonne à lisier,Joskin,Modulo2 11000 ME,Tracteur env. 140 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,11 000 L,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+70,Tonne à lisier,Joskin,Komfort2 11000 TS,Tracteur env. 150 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,"11 000 L, tandem",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+71,Tonne à lisier,Joskin,Komfort2 16000 TS,Tracteur env. 180 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,"16 000 L, tandem",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+72,Tonne à lisier,Joskin,Quadra 18000 TS,Tracteur env. 200 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,"18 000 L, galvanisée",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+73,Tonne à lisier,Joskin,Euroliner 20000 TS,Tracteur env. 220 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,20 000 L,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+74,Tonne à lisier,Joskin,X-Trem 26000 TRS,Tracteur env. 280 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,"26 000 L, tridem",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+75,Épandeur à fumier,Joskin,Siroko S5010/14,Tracteur env. 120 ch,2005 – aujourd'hui,— (traîné),Tablier à barrettes,Épandeur à hérissons verticaux,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+76,Épandeur à fumier,Joskin,Tornado3 T5513/19,Tracteur env. 150 ch,2005 – aujourd'hui,— (traîné),Tablier à barrettes,Épandeur grande capacité,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+77,Épandeur à fumier,Joskin,Ferti-Space2 6015/19,Tracteur env. 160 ch,2005 – aujourd'hui,— (traîné),Tablier à barrettes,Épandeur à table,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+78,Épandeur à fumier,Joskin,Ferti-CAP 7015/23,Tracteur env. 200 ch,2005 – aujourd'hui,— (traîné),Tablier à barrettes,"Épandeur à table, grand volume",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+79,Benne / remorque,Joskin,Trans-Space 7000/23,Tracteur env. 180 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Benne monocoque,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+80,Benne / remorque,Joskin,Trans-Space 8000/27,Tracteur env. 200 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Benne monocoque,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+81,Benne / remorque,Joskin,Trans-KTP 22/50,Tracteur env. 200 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Benne TP enrochement,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+82,Benne / remorque,Joskin,Trans-CAP 6000/22,Tracteur env. 180 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Benne grande capacité,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+83,Benne / remorque,Joskin,Drakkar 8600/33,Tracteur env. 200 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Remorque à fond mouvant,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+84,Benne / remorque,Joskin,Silo-Space2 22/50,Tracteur env. 220 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Remorque ensilage,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+85,Benne / remorque,Joskin,Cargo 5000/20,Tracteur env. 100 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Benne agricole classique,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+86,Benne / remorque,Joskin,Wago 10000,Tracteur env. 130 ch,2005 – aujourd'hui,— (traînée),Hydraulique,Plateau porte-balles,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+87,Matériel d'épandage lisier,Joskin,Pendislide 15 m,— (sur tonne),2010 – aujourd'hui,—,—,Rampe à pendillards,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+88,Matériel d'épandage lisier,Joskin,"Terrasoc 4,8 m",— (sur tonne),2010 – aujourd'hui,—,—,Enfouisseur à dents,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+89,Matériel d'épandage lisier,Joskin,"Multi-Act 7,5 m",— (sur tonne),2010 – aujourd'hui,—,—,Injecteur prairie,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+90,Bétaillère,Joskin,Betimax RDS 7500,Tracteur env. 80 ch,2000 – aujourd'hui,— (traînée),—,Bétaillère à plancher bas,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+91,Matériel prairie,Joskin,Scaraplus 6 m,Tracteur env. 100 ch,— (à vérifier),— (traîné / porté),—,Herse étrille prairie,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+92,Matériel prairie,Joskin,"Roll-Max 6,3 m",Tracteur env. 100 ch,— (à vérifier),— (traîné / porté),—,Rouleau,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+93,Matériel prairie,Joskin,Profi-Disc 4 m,Tracteur env. 140 ch,— (à vérifier),— (traîné / porté),—,Déchaumeur à disques,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+94,Tonne à lisier,Joskin,Komfort2 14000 TS,Tracteur env. 170 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,"14 000 L, tandem",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+95,Tonne à lisier,Joskin,Euroliner 16000 TS,Tracteur env. 180 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,16 000 L,Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+96,Tonne à lisier,Joskin,Quadra 21000 TRS,Tracteur env. 240 ch,2002 – aujourd'hui,— (traînée),Pompe à vide / volumétrique,"21 000 L, tridem",Belgique (Soumagne),"Marque belge (Soumagne, Liège)"
+97,Semoir,Amazone,D9 3000,Tracteur env. 70 ch,2005 – aujourd'hui,— (porté / traîné),Semoir mécanique,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+98,Semoir,Amazone,Cataya 3000 Super,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Semoir porté combinable,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+99,Semoir,Amazone,Centaya 3000 Super,Tracteur env. 140 ch,2005 – aujourd'hui,— (porté / traîné),Semoir pneumatique combiné,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+100,Semoir,Amazone,Avant 6001-2,Tracteur env. 200 ch,2005 – aujourd'hui,— (porté / traîné),Combiné trémie frontale,6 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+101,Semoir,Amazone,Cirrus 3003 Compact,Tracteur env. 140 ch,2005 – aujourd'hui,— (porté / traîné),Semoir traîné disques,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+102,Semoir,Amazone,Cirrus 6003-2,Tracteur env. 200 ch,2005 – aujourd'hui,— (porté / traîné),Semoir traîné disques,6 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+103,Semoir,Amazone,Condor 15001,Tracteur env. 350 ch,2005 – aujourd'hui,— (porté / traîné),Semoir à dents grande largeur,15 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+104,Semoir,Amazone,Primera DMC 6000,Tracteur env. 200 ch,2005 – aujourd'hui,— (porté / traîné),Semoir semis direct,6 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+105,Semoir monograine,Amazone,ED 6000-2C,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Monograine pneumatique,8 rangs,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+106,Semoir monograine,Amazone,Precea 6000-2,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Monograine haute vitesse,8 rangs,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+107,Herse rotative,Amazone,KE 3002,Tracteur env. 100 ch,2005 – aujourd'hui,— (porté / traîné),Herse rotative,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+108,Herse rotative,Amazone,KX 3001,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Herse rotative / cultirotor,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+109,Herse rotative,Amazone,KG 6002-2,Tracteur env. 220 ch,2005 – aujourd'hui,— (porté / traîné),Herse rotative repliable,6 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+110,Déchaumeur,Amazone,Catros+ 3003,Tracteur env. 100 ch,2005 – aujourd'hui,— (porté / traîné),Déchaumeur à disques compact,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+111,Déchaumeur,Amazone,Catros+ 6003-2TX,Tracteur env. 200 ch,2005 – aujourd'hui,— (porté / traîné),Déchaumeur à disques traîné,6 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+112,Déchaumeur,Amazone,Cenius 4003-2,Tracteur env. 180 ch,2005 – aujourd'hui,— (porté / traîné),Déchaumeur à dents,4 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+113,Déchaumeur,Amazone,Cenio 3000,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Déchaumeur à dents porté,3 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+114,Déchaumeur,Amazone,Ceus 6000-2TX,Tracteur env. 300 ch,2005 – aujourd'hui,— (porté / traîné),Combiné disques + dents,6 m,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+115,Charrue,Amazone,Cayron 200,Tracteur env. 100 – 200 ch,2005 – aujourd'hui,— (porté / traîné),Charrue portée réversible,4 à 6 corps,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+116,Épandeur d'engrais,Amazone,ZA-V 1700,Tracteur env. 70 ch,2005 – aujourd'hui,— (porté / traîné),Distributeur centrifuge,Trémie jusqu'à 4 200 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+117,Épandeur d'engrais,Amazone,ZA-TS 3200,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Distributeur centrifuge haut de gamme,Trémie jusqu'à 4 200 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+118,Épandeur d'engrais,Amazone,ZG-TS 7501,Tracteur env. 150 ch,2005 – aujourd'hui,— (porté / traîné),Distributeur traîné,Trémie 7 500 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+119,Pulvérisateur,Amazone,UF 1602,Tracteur env. 100 ch,2005 – aujourd'hui,— (porté / traîné),Pulvérisateur porté,Cuve 1 600 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+120,Pulvérisateur,Amazone,UF 2002,Tracteur env. 120 ch,2005 – aujourd'hui,— (porté / traîné),Pulvérisateur porté,Cuve 2 000 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+121,Pulvérisateur,Amazone,FT 1502,— (cuve frontale),2005 – aujourd'hui,— (porté / traîné),Cuve frontale,1 500 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+122,Pulvérisateur,Amazone,UX 5201 Super,Tracteur env. 150 ch,2005 – aujourd'hui,— (porté / traîné),Pulvérisateur traîné,Cuve 5 200 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+123,Pulvérisateur,Amazone,UX 11201,Tracteur env. 250 ch,2005 – aujourd'hui,— (porté / traîné),Pulvérisateur traîné grande capacité,Cuve 11 200 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+124,Pulvérisateur automoteur,Amazone,Pantera 4504,env. 218 ch,2005 – aujourd'hui,— (porté / traîné),Automoteur hydrostatique,Cuve 4 500 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+125,Pulvérisateur automoteur,Amazone,Pantera 7004,env. 250 ch (à vérifier),2005 – aujourd'hui,— (porté / traîné),Automoteur hydrostatique,Cuve 7 000 L,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+126,Bineuse,Amazone,Venterra 2K,Tracteur env. 100 ch,2005 – aujourd'hui,— (porté / traîné),Bineuse à guidage caméra,Cultures en rangs,Allemagne,"Très présent en Belgique (semis, engrais, pulvérisation)"
+127,Tracteur,Steyr,Kompakt 4055 S,55,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+128,Tracteur,Steyr,Kompakt 4065 S,65,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+129,Tracteur,Steyr,Kompakt 4075,75,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+130,Tracteur,Steyr,Kompakt 4085,86,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+131,Tracteur,Steyr,Kompakt 4095,99,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+132,Tracteur,Steyr,Kompakt 4105,107,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+133,Tracteur,Steyr,Kompakt 4115,114,2014 – aujourd'hui,"FPT F5, 3,4 L",Mécanique / Hi-Lo,Compact utilitaire,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+134,Tracteur,Steyr,Multi 4100,99,2016 – aujourd'hui,"FPT F5, 3,4 / 4,5 L",Semi-powershift 32x32,Polyvalent élevage,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+135,Tracteur,Steyr,Multi 4110,107,2016 – aujourd'hui,"FPT F5, 3,4 / 4,5 L",Semi-powershift 32x32,Polyvalent élevage,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+136,Tracteur,Steyr,Multi 4120,117,2016 – aujourd'hui,"FPT F5, 3,4 / 4,5 L",Semi-powershift 32x32,Polyvalent élevage,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+137,Tracteur,Steyr,Expert 4100 CVT,100,2016 – aujourd'hui,"FPT NEF 4,5 L",S-Control CVT,Compact à variation continue,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+138,Tracteur,Steyr,Expert 4120 CVT,120,2016 – aujourd'hui,"FPT NEF 4,5 L",S-Control CVT,Compact à variation continue,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+139,Tracteur,Steyr,Expert 4130 CVT,130,2016 – aujourd'hui,"FPT NEF 4,5 L",S-Control CVT,Compact à variation continue,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+140,Tracteur,Steyr,Expert 4140 CVT,140,2016 – aujourd'hui,"FPT NEF 4,5 L",S-Control CVT,Compact à variation continue,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+141,Tracteur,Steyr,Profi 4125,126,2016 – aujourd'hui,"FPT NEF 4,5 / 6,7 L",Powershift / CVT,Équivalent Case IH Maxxum,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+142,Tracteur,Steyr,Profi 4135,137,2016 – aujourd'hui,"FPT NEF 4,5 / 6,7 L",Powershift / CVT,Équivalent Case IH Maxxum,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+143,Tracteur,Steyr,Profi 4145,145,2016 – aujourd'hui,"FPT NEF 4,5 / 6,7 L",Powershift / CVT,Équivalent Case IH Maxxum,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+144,Tracteur,Steyr,Absolut 6165 CVT,165,2018 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Puma,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+145,Tracteur,Steyr,Absolut 6175 CVT,175,2018 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Puma,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+146,Tracteur,Steyr,Absolut 6185 CVT,185,2018 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Puma,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+147,Tracteur,Steyr,Absolut 6200 CVT,200,2018 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Puma,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+148,Tracteur,Steyr,Absolut 6220 CVT,220,2018 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Puma,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+149,Tracteur,Steyr,Absolut 6240 CVT,240,2018 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Puma,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+150,Tracteur,Steyr,Terrus 6250 CVT,250,2016 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Optum,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+151,Tracteur,Steyr,Terrus 6270 CVT,270,2016 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Optum,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+152,Tracteur,Steyr,Terrus 6300 CVT,300,2016 – aujourd'hui,"FPT NEF 6,7 L",S-Control CVT,Équivalent Case IH Optum,Autriche (groupe CNH),"Environ 2,6 % du marché belge ; mécanique Case IH"
+153,Tracteur,Landini,Rex4-080 F,env. 75,2016 – aujourd'hui,"Deutz / FPT, 4 cyl.",Mécanique / Robo-Shift,Tracteur spécialisé vigne et verger,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+154,Tracteur,Landini,Rex4-090 F,env. 85,2016 – aujourd'hui,"Deutz / FPT, 4 cyl.",Mécanique / Robo-Shift,Tracteur spécialisé vigne et verger,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+155,Tracteur,Landini,Rex4-110 F,env. 102,2016 – aujourd'hui,"Deutz / FPT, 4 cyl.",Mécanique / Robo-Shift,Tracteur spécialisé vigne et verger,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+156,Tracteur,Landini,Rex4-120 GT,env. 112,2016 – aujourd'hui,"Deutz / FPT, 4 cyl.",Mécanique / Robo-Shift,Tracteur spécialisé vigne et verger,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+157,Tracteur,Landini,Série 5-085,env. 75,2018 – aujourd'hui,"Deutz TCD 3,6 L",Mécanique / Speedfive,Utilitaire élevage,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+158,Tracteur,Landini,Série 5-100,env. 95,2018 – aujourd'hui,"Deutz TCD 3,6 L",Mécanique / Speedfive,Utilitaire élevage,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+159,Tracteur,Landini,Série 5-110,env. 102,2018 – aujourd'hui,"Deutz TCD 3,6 L",Mécanique / Speedfive,Utilitaire élevage,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+160,Tracteur,Landini,Série 5-120,env. 112,2018 – aujourd'hui,"Deutz TCD 3,6 L",Mécanique / Speedfive,Utilitaire élevage,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+161,Tracteur,Landini,Série 6-125,env. 125,2019 – aujourd'hui,"Deutz TCD 4,1 L",Robo-Six / V-Shift (CVT),Polyvalent,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+162,Tracteur,Landini,Série 6-135,env. 135,2019 – aujourd'hui,"Deutz TCD 4,1 L",Robo-Six / V-Shift (CVT),Polyvalent,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+163,Tracteur,Landini,Série 6-145,env. 145,2019 – aujourd'hui,"Deutz TCD 4,1 L",Robo-Six / V-Shift (CVT),Polyvalent,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+164,Tracteur,Landini,Série 7-160,env. 160,2017 – aujourd'hui,"FPT NEF 6,7 L",Robo-Six / V-Shift (CVT),6 cylindres,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+165,Tracteur,Landini,Série 7-175,env. 175,2017 – aujourd'hui,"FPT NEF 6,7 L",Robo-Six / V-Shift (CVT),6 cylindres,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+166,Tracteur,Landini,Série 7-200,env. 200,2017 – aujourd'hui,"FPT NEF 6,7 L",Robo-Six / V-Shift (CVT),6 cylindres,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+167,Tracteur,Landini,Série 7-215,env. 215,2017 – aujourd'hui,"FPT NEF 6,7 L",Robo-Six / V-Shift (CVT),6 cylindres,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+168,Tracteur,Landini,Série 7-230,env. 230,2017 – aujourd'hui,"FPT NEF 6,7 L",Robo-Six / V-Shift (CVT),6 cylindres,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+169,Tracteur,Landini,Série 8-210,env. 210,2020 – aujourd'hui,"FPT NEF 6,7 L",V-Shift (CVT),Haut de gamme Landini,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+170,Tracteur,Landini,Série 8-230,env. 230,2020 – aujourd'hui,"FPT NEF 6,7 L",V-Shift (CVT),Haut de gamme Landini,Italie (groupe Argo),Puissances à vérifier sur la fiche constructeur
+171,Télescopique agricole,Merlo,TurboFarmer TF33.7-115,115,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 3,3 t, levage 7 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+172,Télescopique agricole,Merlo,TurboFarmer TF35.7-115,115,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 3,5 t, levage 7 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+173,Télescopique agricole,Merlo,TurboFarmer TF38.10-115,115,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 3,8 t, levage 10 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+174,Télescopique agricole,Merlo,TurboFarmer TF38.10-145,145,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 3,8 t, levage 10 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+175,Télescopique agricole,Merlo,TurboFarmer TF42.7-136,136,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,2 t, levage 7 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+176,Télescopique agricole,Merlo,TurboFarmer TF42.7-145,145,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,2 t, levage 7 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+177,Télescopique agricole,Merlo,TurboFarmer TF45.11-145,145,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,5 t, levage 11 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+178,Télescopique agricole,Merlo,TurboFarmer TF50.8-170,170,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 5,0 t, levage 8 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+179,Télescopique agricole,Merlo,TurboFarmer TF65.9T-170,170,2000 – aujourd'hui (versions successives),Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 6,5 t, levage 9 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+180,Télescopique agricole,Merlo,MultiFarmer MF40.7,env. 156,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,0 t, levage 7 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+181,Télescopique agricole,Merlo,MultiFarmer MF40.9,env. 156,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,0 t, levage 9 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+182,Télescopique agricole,Merlo,MultiFarmer MF44.9,env. 156,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,4 t, levage 9 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+183,Télescopique agricole,Merlo,Compact P25.6 Top,75,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 2,5 t, levage 6 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+184,Télescopique agricole,Merlo,Compact P27.6 Plus,75,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 2,7 t, levage 6 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+185,Télescopique agricole,Merlo,Compact P30.7,75,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 3,0 t, levage 7 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+186,Télescopique agricole,Merlo,Compact P32.6 Plus,75,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 3,2 t, levage 6 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+187,Télescopique BTP,Merlo,Panoramic P40.13,env. 115,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,0 t, levage 13 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+188,Télescopique BTP,Merlo,Panoramic P40.17,env. 115,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,0 t, levage 17 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+189,Télescopique BTP,Merlo,Panoramic P50.18 HM,env. 156,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 5,0 t, levage 18 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+190,Télescopique BTP,Merlo,Panoramic P55.9 CS,env. 156,2010 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 5,5 t, levage 9 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+191,Télescopique rotatif,Merlo,Roto R40.18 S,env. 170,2012 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,0 t, levage 18 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+192,Télescopique rotatif,Merlo,Roto R45.21 S,env. 170,2012 – aujourd'hui,Deutz / FPT,Hydrostatique EPD / CVTronic,"Capacité 4,5 t, levage 21 m",Italie,"Concurrent direct de Manitou, très présent en élevage"
+193,Télescopique électrique,Merlo,eWorker 25.5-90,Électrique,2020 – aujourd'hui,Batterie lithium,Électrique,"Capacité 2,5 t, levage 5 m, compact",Italie,"Concurrent direct de Manitou, très présent en élevage"
+194,Chargeur de cour (Hoftrac),Weidemann,1140,env. 22,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Compact pour étables étroites,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+195,Chargeur de cour (Hoftrac),Weidemann,1160 eHoftrac,Électrique,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Hoftrac électrique,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+196,Chargeur de cour (Hoftrac),Weidemann,1280,env. 32,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Hoftrac polyvalent,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+197,Chargeur de cour (Hoftrac),Weidemann,1380,env. 32,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Hoftrac polyvalent,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+198,Chargeur de cour (Hoftrac),Weidemann,1770,env. 33,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Hoftrac compact puissant,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+199,Chargeur de cour (Hoftrac),Weidemann,1880,env. 45,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Hoftrac,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+200,Chargeur de cour (Hoftrac),Weidemann,2080,env. 50,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Chargeur articulé,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+201,Chargeur de cour (Hoftrac),Weidemann,3080,env. 61,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Chargeur articulé,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+202,Chargeur de cour (Hoftrac),Weidemann,4080,env. 60,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Chargeur articulé,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+203,Chargeur de cour (Hoftrac),Weidemann,4080T,env. 60,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Chargeur articulé télescopique,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+204,Chargeur de cour (Hoftrac),Weidemann,5080T,env. 75,2010 – aujourd'hui,Kubota / Perkins / Deutz,Hydrostatique,Chargeur articulé télescopique,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+205,Télescopique agricole,Weidemann,T4512,env. 25,2012 – aujourd'hui,Kubota / Deutz,Hydrostatique,"Télescopique compact, levage 4,5 m",Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+206,Télescopique agricole,Weidemann,T5522,env. 50,2012 – aujourd'hui,Kubota / Deutz,Hydrostatique,"Levage 5,5 m",Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+207,Télescopique agricole,Weidemann,T6027,env. 75,2012 – aujourd'hui,Kubota / Deutz,Hydrostatique,Levage 6 m,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+208,Télescopique agricole,Weidemann,T7035,env. 75,2012 – aujourd'hui,Kubota / Deutz,Hydrostatique,Levage 7 m,Allemagne (groupe Wacker Neuson),"Chargeurs de cour très répandus en élevage ; puissances approximatives"
+209,Chargeur articulé,Schäffer,23e,Électrique,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Chargeur électrique compact,Allemagne,"Chargeurs articulés, puissances approximatives"
+210,Chargeur articulé,Schäffer,24e,Électrique,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Chargeur électrique,Allemagne,"Chargeurs articulés, puissances approximatives"
+211,Chargeur articulé,Schäffer,2028,env. 25,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Compact pour étables,Allemagne,"Chargeurs articulés, puissances approximatives"
+212,Chargeur articulé,Schäffer,2430,env. 30,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Compact,Allemagne,"Chargeurs articulés, puissances approximatives"
+213,Chargeur articulé,Schäffer,3550,env. 45,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Polyvalent,Allemagne,"Chargeurs articulés, puissances approximatives"
+214,Chargeur articulé,Schäffer,4670,env. 61,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Polyvalent,Allemagne,"Chargeurs articulés, puissances approximatives"
+215,Chargeur articulé,Schäffer,4670T,env. 61,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Bras télescopique,Allemagne,"Chargeurs articulés, puissances approximatives"
+216,Chargeur articulé,Schäffer,5680,env. 75,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Puissant,Allemagne,"Chargeurs articulés, puissances approximatives"
+217,Chargeur articulé,Schäffer,5680T,env. 75,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Bras télescopique,Allemagne,"Chargeurs articulés, puissances approximatives"
+218,Chargeur articulé,Schäffer,6680T,env. 75,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Bras télescopique,Allemagne,"Chargeurs articulés, puissances approximatives"
+219,Chargeur articulé,Schäffer,8620T,env. 102,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Grand chargeur télescopique,Allemagne,"Chargeurs articulés, puissances approximatives"
+220,Chargeur articulé,Schäffer,9660T,env. 156,2010 – aujourd'hui,Kubota / Deutz,Hydrostatique,Le plus puissant de la gamme,Allemagne,"Chargeurs articulés, puissances approximatives"
+221,Chargeur sur pneus,Kramer,5035,env. 25,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+222,Chargeur sur pneus,Kramer,5040,env. 34,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+223,Chargeur sur pneus,Kramer,5050,env. 45,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+224,Chargeur sur pneus,Kramer,5055,env. 50,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+225,Chargeur sur pneus,Kramer,5065,env. 60,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+226,Chargeur sur pneus,Kramer,5075,env. 75,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+227,Chargeur sur pneus,Kramer,5085,env. 75,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+228,Chargeur sur pneus,Kramer,8085,env. 75,2012 – aujourd'hui,Deutz / Kubota,Hydrostatique,Chargeur à essieux directeurs (Allrad),Allemagne (groupe Wacker Neuson),Puissances approximatives
+229,Télescopique agricole,Kramer,KT144,env. 75,2012 – aujourd'hui,Deutz,Hydrostatique,"Levage 4,4 m",Allemagne (groupe Wacker Neuson),Puissances approximatives
+230,Télescopique agricole,Kramer,KT276,env. 102,2012 – aujourd'hui,Deutz,Hydrostatique,Levage 7 m,Allemagne (groupe Wacker Neuson),Puissances approximatives
+231,Télescopique agricole,Kramer,KT357,env. 136,2012 – aujourd'hui,Deutz,Hydrostatique,Levage 7 m,Allemagne (groupe Wacker Neuson),Puissances approximatives
+232,Télescopique agricole,Kramer,KT407,env. 136,2012 – aujourd'hui,Deutz,Hydrostatique,"Capacité 4 t, levage 7 m",Allemagne (groupe Wacker Neuson),Puissances approximatives
+233,Télescopique agricole,Kramer,KT559,env. 156,2012 – aujourd'hui,Deutz,Hydrostatique,"Capacité 5,5 t, levage 9 m",Allemagne (groupe Wacker Neuson),Puissances approximatives
+234,Arracheuse betteraves (automotrice),Holmer,Terra Dos T4-30,env. 625,2013 – 2021,Mercedes-Benz OM 502,Automotrice 6 rangs,Trémie env. 30 m³,Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+235,Arracheuse betteraves (automotrice),Holmer,Terra Dos T4-40,env. 625,2013 – 2021,Mercedes-Benz OM 502,Automotrice 6 rangs,Trémie env. 40 m³,Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+236,Arracheuse betteraves (automotrice),Holmer,Terra Dos T5,env. 626 (460 kW),2021 – aujourd'hui,"Mercedes-Benz OM 473, 15,6 L",Automotrice 6 rangs,"Trémie env. 40 m³, crabe",Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+237,Arracheuse betteraves (automotrice),Holmer,Terra Dos T5-40,env. 626,2021 – aujourd'hui,Mercedes-Benz OM 473,Automotrice 6 rangs,Trémie 40 m³,Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+238,Porteur automoteur,Holmer,Terra Variant 435,env. 435,2010 – aujourd'hui,Mercedes-Benz,Hydrostatique,Porteur d'épandage basse pression,Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+239,Porteur automoteur,Holmer,Terra Variant 585,env. 585,2010 – aujourd'hui,Mercedes-Benz,Hydrostatique,Porteur d'épandage grande capacité,Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+240,Chargeuse de betteraves,Holmer,Terra Felis 3,env. 360,2016 – aujourd'hui,Mercedes-Benz,Automotrice,Chargeur-nettoyeur de tas de betteraves,Allemagne (groupe Exel),Très utilisé par les entrepreneurs betteraviers
+241,Arracheuse betteraves (automotrice),Vervaet,Q-616,env. 625,2016 – aujourd'hui,MAN / Mercedes-Benz,Automotrice 6 rangs,Trémie env. 30 m³,Pays-Bas,Très présent en Belgique et aux Pays-Bas
+242,Arracheuse betteraves (automotrice),Vervaet,Q-621,env. 625,2016 – aujourd'hui,MAN / Mercedes-Benz,Automotrice 6 rangs,Trémie env. 40 m³,Pays-Bas,Très présent en Belgique et aux Pays-Bas
+243,Porteur automoteur,Vervaet,Hydro Trike 5x5,env. 435,2005 – aujourd'hui,MAN / Mercedes-Benz,Hydrostatique,Porteur d'épandage de lisier,Pays-Bas,Très présent en Belgique et aux Pays-Bas
+244,Porteur automoteur,Vervaet,Hydro Trike XL,env. 476,2005 – aujourd'hui,MAN / Mercedes-Benz,Hydrostatique,Porteur grande capacité,Pays-Bas,Très présent en Belgique et aux Pays-Bas
+245,Robot de traite,Lely,Astronaut A5,Électrique,2018 – aujourd'hui,—,Bras hybride,1 stalle pour env. 60 – 70 vaches,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+246,Robot de traite,Lely,Astronaut A4,Électrique,2010 – 2018,—,Bras hydraulique,Génération précédente,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+247,Robot de traite,Lely,Astronaut Max,Électrique,2024 – aujourd'hui,—,Bras électrique,Dernière génération,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+248,Alimentation automatisée,Lely,Vector,Électrique,2012 – aujourd'hui,—,Robot d'alimentation,Mélange et distribution automatiques,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+249,Alimentation automatisée,Lely,Juno,Électrique,2008 – aujourd'hui,—,Robot repousse-fourrage,Repousse la ration au cornadis,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+250,Raclage,Lely,Discovery 90 SW,Électrique,2016 – aujourd'hui,—,Robot racleur,Caillebotis,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+251,Raclage,Lely,Discovery 120 Collector,Électrique,2016 – aujourd'hui,—,Robot aspirateur,Sols pleins,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+252,Élevage des veaux,Lely,Calm,Électrique,2010 – aujourd'hui,—,Distributeur automatique de lait,Veaux,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+253,Confort animal,Lely,Luna,Électrique,2005 – aujourd'hui,—,Brosse à vaches,Bien-être,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+254,Alimentation,Lely,Cosmix,Électrique,2005 – aujourd'hui,—,Distributeur de concentrés,Stalle d'alimentation,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+255,Pâturage,Lely,Grazeway,Électrique,2010 – aujourd'hui,—,Porte de tri,Gestion du pâturage,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+256,Gestion des effluents,Lely,Sphere,Électrique,2019 – aujourd'hui,—,Séparation des effluents,Réduction des émissions d'ammoniac,Pays-Bas,"Leader des robots de traite, très présent en Belgique"
+257,Herse rotative,Maschio Gaspardo,Aquila 3000,Tracteur env. 120 – 200 ch,2010 – aujourd'hui,— (portée),Herse rotative,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+258,Herse rotative,Maschio Gaspardo,Aquila 4000,Tracteur env. 150 – 250 ch,2010 – aujourd'hui,— (portée),Herse rotative,4 m,Italie,Modèles à vérifier sur la fiche constructeur
+259,Herse rotative,Maschio Gaspardo,Gabbiano 6000,Tracteur env. 180 – 300 ch,2010 – aujourd'hui,— (portée),Herse rotative,"6 m, repliable",Italie,Modèles à vérifier sur la fiche constructeur
+260,Herse rotative,Maschio Gaspardo,DM Rapido 3000,Tracteur env. 100 – 180 ch,2010 – aujourd'hui,— (portée),Herse rotative,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+261,Charrue,Maschio Gaspardo,Unico M,Tracteur env. 100 – 200 ch,2012 – aujourd'hui,— (portée),Charrue réversible,3 à 5 corps,Italie,Modèles à vérifier sur la fiche constructeur
+262,Charrue,Maschio Gaspardo,Unico L,Tracteur env. 150 – 300 ch,2012 – aujourd'hui,— (portée),Charrue réversible,4 à 6 corps,Italie,Modèles à vérifier sur la fiche constructeur
+263,Semoir,Maschio Gaspardo,Pinta 300,Tracteur env. 80 ch,2010 – aujourd'hui,— (porté / traîné),Semoir mécanique,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+264,Semoir,Maschio Gaspardo,Nina 300,Tracteur env. 80 ch,2010 – aujourd'hui,— (porté / traîné),Semoir mécanique,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+265,Semoir,Maschio Gaspardo,Dama 300,Tracteur env. 120 ch,2010 – aujourd'hui,— (porté / traîné),Semoir pneumatique combiné,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+266,Semoir,Maschio Gaspardo,Centauro 600,Tracteur env. 200 ch,2010 – aujourd'hui,— (porté / traîné),Semoir traîné,6 m,Italie,Modèles à vérifier sur la fiche constructeur
+267,Semoir,Maschio Gaspardo,Chronos 8 rangs,Tracteur env. 120 ch,2010 – aujourd'hui,— (porté / traîné),Semoir monograine électrique,8 rangs,Italie,Modèles à vérifier sur la fiche constructeur
+268,Semoir,Maschio Gaspardo,SP 8 rangs,Tracteur env. 100 ch,2010 – aujourd'hui,— (porté / traîné),Semoir monograine pneumatique,8 rangs,Italie,Modèles à vérifier sur la fiche constructeur
+269,Broyeur,Maschio Gaspardo,Bisonte 280,Tracteur env. 80 ch,2010 – aujourd'hui,— (porté),Broyeur à marteaux,"Broyeur 2,8 m",Italie,Modèles à vérifier sur la fiche constructeur
+270,Broyeur,Maschio Gaspardo,Giraffa 210,Tracteur env. 70 ch,2010 – aujourd'hui,— (porté),Broyeur à marteaux,Broyeur d'accotement,Italie,Modèles à vérifier sur la fiche constructeur
+271,Déchaumeur,Maschio Gaspardo,Terremoto 300,Tracteur env. 150 ch,2014 – aujourd'hui,— (porté),Décompacteur,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+272,Déchaumeur,Maschio Gaspardo,Attila 300,Tracteur env. 120 ch,2014 – aujourd'hui,— (porté),Déchaumeur à dents,3 m,Italie,Modèles à vérifier sur la fiche constructeur
+273,Préparation du sol,Bednar,Swifter SM 6000,Tracteur env. 150 ch,2010 – aujourd'hui,— (porté / traîné),Vibroculteur,6 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+274,Préparation du sol,Bednar,Swifter SO 8000,Tracteur env. 200 ch,2010 – aujourd'hui,— (porté / traîné),Vibroculteur,8 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+275,Déchaumeur,Bednar,Swifterdisc XN 3000,Tracteur env. 100 ch,2012 – aujourd'hui,— (porté / traîné),Déchaumeur à disques,3 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+276,Déchaumeur,Bednar,Swifterdisc XE 6000,Tracteur env. 180 ch,2012 – aujourd'hui,— (porté / traîné),Déchaumeur à disques,6 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+277,Déchaumeur,Bednar,Swifterdisc XO 9000,Tracteur env. 280 ch,2012 – aujourd'hui,— (porté / traîné),Déchaumeur à disques,9 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+278,Déchaumeur,Bednar,Atlas AN 3000,Tracteur env. 150 ch,2014 – aujourd'hui,— (traîné),Déchaumeur à disques lourds,3 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+279,Déchaumeur,Bednar,Atlas AO 6000,Tracteur env. 300 ch,2014 – aujourd'hui,— (traîné),Déchaumeur à disques lourds,6 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+280,Cultivateur,Bednar,Fenix FN 3000,Tracteur env. 150 ch,2012 – aujourd'hui,— (porté / traîné),Cultivateur à dents,3 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+281,Cultivateur,Bednar,Fenix FO 5000,Tracteur env. 250 ch,2012 – aujourd'hui,— (porté / traîné),Cultivateur à dents,5 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+282,Décompacteur,Bednar,Terraland TN 3000,Tracteur env. 180 ch,2014 – aujourd'hui,— (porté),Décompacteur,3 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+283,Semoir,Bednar,Omega OO 4000,Tracteur env. 150 ch,2014 – aujourd'hui,— (traîné),Semoir pneumatique à disques,4 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+284,Semoir,Bednar,Omega OO 6000,Tracteur env. 200 ch,2014 – aujourd'hui,— (traîné),Semoir pneumatique à disques,6 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+285,Semoir,Bednar,Corsa CE 6000,Tracteur env. 200 ch,2018 – aujourd'hui,— (traîné),Semoir combiné,6 m,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+286,Strip-till,Bednar,Strip-Master EN 6 rangs,Tracteur env. 150 ch,2016 – aujourd'hui,— (porté),Strip-till,6 rangs,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+287,Bineuse,Bednar,Row-Master RN 6 rangs,Tracteur env. 80 ch,2018 – aujourd'hui,— (porté),Bineuse,6 rangs,Tchéquie,"Fabricant tchèque en forte croissance en Belgique ; largeurs indicatives"
+288,Mélangeuse,Strautmann,Verti-Mix 1251,Tracteur env. 80 ch,2008 – aujourd'hui,— (traînée),Mélangeuse à vis verticale,"12,5 m³",Allemagne,Volumes indicatifs
+289,Mélangeuse,Strautmann,Verti-Mix 1401,Tracteur env. 90 ch,2008 – aujourd'hui,— (traînée),Mélangeuse à vis verticale,14 m³,Allemagne,Volumes indicatifs
+290,Mélangeuse,Strautmann,Verti-Mix 1801,Tracteur env. 100 ch,2008 – aujourd'hui,— (traînée),Mélangeuse à vis verticale,18 m³,Allemagne,Volumes indicatifs
+291,Mélangeuse,Strautmann,Verti-Mix 2401 Double,Tracteur env. 130 ch,2008 – aujourd'hui,— (traînée),Mélangeuse à vis verticale,24 m³,Allemagne,Volumes indicatifs
+292,Autochargeuse,Strautmann,Tera-Vitesse CFS 4601,Tracteur env. 150 ch,2012 – aujourd'hui,— (traînée),Autochargeuse,Env. 46 m³,Allemagne,Volumes indicatifs
+293,Autochargeuse,Strautmann,Giga-Vitesse CFS 4401,Tracteur env. 150 ch,2012 – aujourd'hui,— (traînée),Autochargeuse,Env. 44 m³,Allemagne,Volumes indicatifs
+294,Autochargeuse,Strautmann,Magnon CFS 4301,Tracteur env. 140 ch,2012 – aujourd'hui,— (traînée),Autochargeuse,Env. 43 m³,Allemagne,Volumes indicatifs
+295,Épandeur à fumier,Strautmann,PS 1401,Tracteur env. 100 ch,2010 – aujourd'hui,— (traîné),Épandeur,Env. 14 t,Allemagne,Volumes indicatifs
+296,Épandeur à fumier,Strautmann,PS 2201,Tracteur env. 140 ch,2010 – aujourd'hui,— (traîné),Épandeur,Env. 22 t,Allemagne,Volumes indicatifs
+297,Désileuse,Strautmann,Sherpa 100,Électrique,2016 – aujourd'hui,—,Désileuse automotrice compacte,Petites étables,Allemagne,Volumes indicatifs
+298,Mélangeuse,Trioliet,Solomix 2 1200,Tracteur env. 70 ch,2012 – aujourd'hui,— (traînée),Mélangeuse à vis verticales,12 m³,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+299,Mélangeuse,Trioliet,Solomix 2 1600 ZK,Tracteur env. 90 ch,2012 – aujourd'hui,— (traînée),Mélangeuse à vis verticales,16 m³,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+300,Mélangeuse,Trioliet,Solomix 2 2000 ZK,Tracteur env. 110 ch,2012 – aujourd'hui,— (traînée),Mélangeuse à vis verticales,20 m³,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+301,Mélangeuse,Trioliet,Solomix 2 2400 ZK,Tracteur env. 130 ch,2012 – aujourd'hui,— (traînée),Mélangeuse à vis verticales,24 m³,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+302,Mélangeuse automotrice,Trioliet,Solomix 3 2200 VLL,env. 200,2012 – aujourd'hui,Deutz / Volvo,Automotrice,Fraise de désilage intégrée,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+303,Mélangeuse automotrice,Trioliet,Gigant 600,env. 250,2012 – aujourd'hui,Deutz / Volvo,Automotrice,Grande capacité,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+304,Alimentation automatisée,Trioliet,Triomatic T40,Électrique,2015 – aujourd'hui,—,Robot d'alimentation,Distribution automatique,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+305,Désileuse,Trioliet,Triobloc,— (portée),2005 – aujourd'hui,—,Coupe-ensilage,Blocs d'ensilage,Pays-Bas,"Spécialiste de l'alimentation du bétail ; volumes indicatifs"
+306,Pulvérisateur automoteur,Agrifac,Condor Endurance II,env. 400,2019 – aujourd'hui,Cummins / Deutz,Hydrostatique,"Cuve 5 000 – 8 000 L, rampe jusqu'à 55 m",Pays-Bas (groupe Exel),"Spécialiste néerlandais, très présent en Belgique"
+307,Pulvérisateur automoteur,Agrifac,Condor V,env. 300,2015 – aujourd'hui,Deutz,Hydrostatique,Cuve 4 000 – 5 000 L,Pays-Bas (groupe Exel),"Spécialiste néerlandais, très présent en Belgique"
+308,Pulvérisateur traîné,Agrifac,Milan,Tracteur env. 150 ch,2010 – aujourd'hui,— (traîné),Pulvérisateur traîné,Cuve 4 000 – 6 000 L,Pays-Bas (groupe Exel),"Spécialiste néerlandais, très présent en Belgique"
+309,Arracheuse betteraves (automotrice),Agrifac,Hexx Traxx,env. 625,2018 – aujourd'hui,Volvo,Automotrice 6 rangs sur chenilles,Trémie env. 30 m³,Pays-Bas (groupe Exel),"Spécialiste néerlandais, très présent en Belgique"
