@@ -89,8 +89,11 @@ def est_ancienne(b) -> bool:
 
 
 class Ecriture:
-    def __init__(self, url: str):
+    def __init__(self, url: str, nouveaux_seulement: bool = False):
         import psycopg2
+
+        # Machines déjà en base : laissées telles quelles (aucune mise à jour des specs).
+        self.nouveaux_seulement = nouveaux_seulement
 
         self.conn = psycopg2.connect(url)
         self.enums = self._enums()
@@ -207,6 +210,8 @@ class Ecriture:
         )
         row = cur.fetchone()
         nouvelle = row is None
+        if not nouvelle and self.nouveaux_seulement:
+            return "ignoree_existante", row[0]
         ancienne = est_ancienne(b)
         if nouvelle:
             cur.execute(

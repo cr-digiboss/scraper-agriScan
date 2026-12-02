@@ -27,6 +27,7 @@ from datetime import datetime
 from pathlib import Path
 
 from .extraction import dedoublonner, extraire, separer_variantes
+from .depuis_csv import depuis_csv
 from .sources import MARQUES, collecter, depuis_json, depuis_xlsx, resoudre_marques
 
 log = logging.getLogger("scraper_bis")
@@ -39,11 +40,17 @@ def main(argv: list[str] | None = None) -> int:
                     help="marques séparées par des virgules, ou « toutes » (défaut : kuhn,lemken,monosem)")
     origine = ap.add_mutually_exclusive_group()
     origine.add_argument("--depuis-xlsx", metavar="FICHIER", help="extraire depuis un Excel (colonnes brand, name, specs…)")
+    origine.add_argument("--depuis-csv", metavar="FICHIER",
+                         help="importer le tableau « Catalogue machines agricoles Belgique » (voir depuis_csv.py)")
     origine.add_argument("--depuis-json", metavar="FICHIER", help="extraire depuis le brut.json d'une collecte précédente")
     ap.add_argument("--max-categories", type=int, metavar="N", help="collecte : seulement les N premières catégories par marque")
     ap.add_argument("--complet", action="store_true", help="collecte : relire aussi les machines déjà en base")
     ap.add_argument("--llm", action="store_true", help="compléter les champs clés manquants avec Mistral (MISTRAL_API_KEY)")
     ap.add_argument("--llm-max", type=int, default=50, metavar="N", help="nombre maximal de machines envoyées au LLM (défaut 50)")
+    ap.add_argument("--garder-marques-scrapees", action="store_true",
+                    help="--depuis-csv : importer aussi les marques que le scraper collecte déjà (risque de doublons)")
+    ap.add_argument("--nouveaux-seulement", action="store_true",
+                    help="avec --ecrire : ne pas toucher aux machines déjà en base (aucune mise à jour des specs)")
     ap.add_argument("--ecrire", action="store_true", help="écrire en base : DEV (DATABASE_URL_DEV), ou production avec --prod")
     ap.add_argument("--prod", action="store_true", help="avec --ecrire : écrire dans la base de PRODUCTION (DATABASE_URL)")
     ap.add_argument("--qdrant", action="store_true", help="indexer dans Qdrant les machines créées ou modifiées")
@@ -104,7 +111,7 @@ def main(argv: list[str] | None = None) -> int:
         doublons_tous.extend(doublons)
         if not url:
             return
-        ecr = Ecriture(url)
+        ecr = Ecriture(url, nouveaux_seulement=args.nouveaux_seulement)
         try:
             for e in extraites:
                 ecr.ecrire(e)
@@ -123,8 +130,13 @@ def main(argv: list[str] | None = None) -> int:
 
     # ── 1. Fiches brutes
     journal: dict[str, dict] = {}
-    if args.depuis_xlsx or args.depuis_json:
-        if args.depuis_xlsx:
+    bilan_csv = None
+    if args.depuis_xlsx or args.depuis_json or args.depuis_csv:
+        if args.depuis_csv:
+            brutes, bilan_csv = depuis_csv(args.depuis_csv, args.garder_marques_scrapees)
+            origine_txt = f"tableau CSV {Path(args.depuis_csv).name}"
+            log.info("Conversion du CSV :\n" + bilan_csv.resume())
+        elif args.depuis_xlsx:
             filtre = None
             if args.marques != ap.get_default("marques"):
                 filtre = {m.strip().lower() for m in args.marques.split(",") if m.strip()}
@@ -166,6 +178,9 @@ def main(argv: list[str] | None = None) -> int:
     dossier = Path(args.sortie) / datetime.now().strftime("%Y-%m-%d_%H%M%S")
     chemin = ecrire_sorties(dossier, brutes, extraites_toutes, journal, ecriture, origine_txt, doublons_tous)
     log.info(f"Rapport : {chemin}")
+    if bilan_csv is not None:
+        (dossier / "conversion_csv.md").write_text(bilan_csv.markdown(), encoding="utf-8")
+        log.info(f"Détail de la conversion CSV : {dossier / 'conversion_csv.md'}")
     # Échec (rouge dans GitHub) seulement si des écritures ont échoué ; une marque dont
     # le site n'a pas répondu est signalée dans le rapport sans bloquer les autres.
     return 1 if compteurs.get("erreur") else 0

@@ -120,6 +120,7 @@ def ecrire_sorties(
             f"| Machines mises à jour | {c.get('mise_a_jour', 0)} |",
             f"| Inchangées (même contenu) | {c.get('inchangee', 0)} |",
             f"| Ignorées (catégorie non classée) | {c.get('ignoree_categorie', 0)} |",
+            f"| Ignorées (déjà en base, --nouveaux-seulement) | {c.get('ignoree_existante', 0)} |",
             f"| Erreurs | {c.get('erreur', 0)} |",
             f"| Colonnes remplies | {c.get('colonnes_ecrites', 0)} |",
             f"| Valeurs seulement proposées (champ déjà validé) | {c.get('valeurs_proposees', 0)} |",

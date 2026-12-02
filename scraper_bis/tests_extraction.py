@@ -131,8 +131,56 @@ def verifier_anciennes():
     assert not est_ancienne(fiche({"annee": ""}, annee_debut="1995"))
 
 
+def verifier_csv():
+    import os
+    import tempfile
+
+    from .depuis_csv import depuis_csv
+
+    entete = ("N°,Catégorie,Marque,Modèle,Puissance (ch),Années de production,Moteur,Transmission / système,"
+              "Caractéristiques clés,Origine de la marque,Lien avec la Belgique / remarque\n")
+    lignes = [
+        "1,Tracteur,Deutz-Fahr,4070E,65,2015 – aujourd'hui,Moteur X,Mécanique,Simple,Allemagne,N°4 en Belgique",
+        "2,Télescopique BTP,Merlo,TF 33,env. 100,2010 – aujourd'hui,,,Chantier,Italie,",
+        "3,Robot de traite,Lely,Astronaut,Électrique,2015 – aujourd'hui,,,Traite,Pays-Bas,",
+        "4,Tonne à lisier,Joskin,Modulo2,Tracteur env. 80 ch,2002 – aujourd'hui,,Pompe,5 000 L,Belgique,",
+        "5,Arracheuse automotrice,Holmer,T4-30,env. 626 (460 kW),2013 – 2021,Mercedes,Auto,Trémie,Allemagne,",
+        "6,Semoir,Amazone,ADP,—,— (à vérifier),,,Semoir,Allemagne,",
+        "7,Truc inconnu,Joskin,Machin,env. 90 (à vérifier),—,,,,Belgique,",
+    ]
+    with tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False, encoding="utf-8-sig") as f:
+        f.write(entete + "\n".join(lignes) + "\n")
+        chemin = f.name
+    try:
+        fiches, bilan = depuis_csv(chemin)
+        par_nom = {x.nom: x for x in fiches}
+        # Non agricole écarté, marque déjà scrapée (Amazone) ignorée
+        assert set(par_nom) == {"4070E", "Modulo2", "T4-30", "Machin"}, set(par_nom)
+        assert sum(len(v) for v in bilan.ecartees.values()) == 2
+        assert bilan.marques_ignorees["Amazone"] == 1
+        # Marque gardée telle qu'écrite, puissance et années lues selon leur sens
+        d = par_nom["4070E"]
+        assert d.marque == "Deutz-Fahr" and d.categorie == "Tracteur"
+        assert d.specs["Puissance (ch)"] == "65 ch" and d.annee_debut == "2015" and d.annee_fin == "" and d.statut == "active"
+        assert "N°4 en Belgique" in d.description and "Belgique" not in " ".join(d.specs)
+        # Outil : puissance REQUISE
+        assert par_nom["Modulo2"].specs["Puissance tracteur requise (ch)"] == "80 ch"
+        assert "Puissance (ch)" not in par_nom["Modulo2"].specs
+        # Période terminée : fin de production et statut, kW entre parenthèses ignorés
+        h = par_nom["T4-30"]
+        assert h.specs["Puissance (ch)"] == "626 ch" and h.annee_fin == "2021" and h.statut == "discontinued"
+        # Catégorie inconnue → Autre ; valeur « à vérifier » signalée
+        assert par_nom["Machin"].categorie == "Autre" and "Truc inconnu" in bilan.categories_inconnues
+        assert any("Machin" in x for x in bilan.a_verifier)
+        # Avec garder_marques_scrapees, Amazone est importé
+        assert "ADP" in {x.nom for x in depuis_csv(chemin, True)[0]}
+    finally:
+        os.unlink(chemin)
+
+
 if __name__ == "__main__":
     verifier_unites()
     verifier_extraction()
     verifier_anciennes()
+    verifier_csv()
     print("Tous les tests passent.")
