@@ -9,7 +9,7 @@ Règles :
   seulement proposée (AttributProvenance) et la fiche repasse « à vérifier ».
 - statut (active / discontinued) et années suivent le site ; l'image n'est remplie que
   si la fiche n'en a pas (une image choisie dans l'admin n'est jamais remplacée).
-- machine nouvelle d'avant 2010 (année du modèle ou fin de production) → créée avec
+- machine nouvelle d'avant 2010 (dernière année connue du modèle ou de sa production) → créée avec
   disponibleConcess = false : ce n'est plus du matériel neuf. Seule la création en décide ; une
   mise à jour ne touche jamais disponibleConcess, pour respecter un choix fait dans l'admin.
 - catégorie : sous-catégorie « parent__enfant » quand le site en donne une, comme
@@ -21,6 +21,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import re
 from collections import Counter
 from urllib.parse import urlparse
 
@@ -60,20 +61,31 @@ def _annee(v: str) -> int | None:
 
 
 SEUIL_ANCIEN = 2010  # avant cette année, une machine n'est plus vendue en neuf
+_ANNEE = re.compile(r"\b(?:19|20)\d{2}\b")
+
+
+def _annees(v: object) -> list[int]:
+    """Toutes les années lues dans une valeur : « 1993 », « 2007-2012 », « de 2009 à 2013 »…"""
+    if v is None:
+        return []
+    return [n for n in (int(m) for m in _ANNEE.findall(str(v))) if 1900 <= n <= 2100]
 
 
 def est_ancienne(b) -> bool:
-    """Modèle d'avant 2010 : année du modèle (specs.annee) ou fin de production.
+    """Modèle dont la DERNIÈRE année connue est antérieure à 2010.
+
+    Les années viennent de specs.annee (une année ou une période) et de la fin de
+    production. On retient la plus récente : un modèle « 2007-2012 » a été vendu
+    jusqu'en 2012, il n'est donc pas ancien. En cas de données contradictoires, la
+    plus récente l'emporte, par prudence (mieux vaut proposer un modèle de trop
+    que d'en cacher un encore vendu).
 
     L'année de début (anneeDebut) n'est volontairement pas utilisée : un modèle lancé
     avant 2010 peut rester au catalogue et se vendre encore en neuf.
     """
     specs = b.specs if isinstance(b.specs, dict) else {}
-    for valeur in (specs.get("annee"), b.annee_fin):
-        annee = _annee(valeur) if valeur not in (None, "") else None
-        if annee is not None and annee < SEUIL_ANCIEN:
-            return True
-    return False
+    annees = _annees(specs.get("annee")) + _annees(b.annee_fin)
+    return bool(annees) and max(annees) < SEUIL_ANCIEN
 
 
 class Ecriture:

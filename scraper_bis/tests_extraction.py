@@ -103,15 +103,28 @@ def verifier_anciennes():
         return FicheBrute("M", "n", "Tracteurs", specs if specs is not None else {},
                           annee_debut=annee_debut, annee_fin=annee_fin)
 
+    # Une année seule
     assert est_ancienne(fiche({"annee": "1993"}))
-    assert est_ancienne(fiche({"annee": "1989-1995"}))
     assert est_ancienne(fiche({"annee": 1999}))
-    assert est_ancienne(fiche(annee_fin="1998"))
-    assert est_ancienne(fiche({"annee": "2005"}))
     assert est_ancienne(fiche({"annee": "2009"}))
     assert not est_ancienne(fiche({"annee": "2010"}))
     assert not est_ancienne(fiche({"annee": "2023"}))
+    # Une période : c'est la dernière année qui compte
+    assert est_ancienne(fiche({"annee": "1989-1995"}))
+    assert est_ancienne(fiche({"annee": "2005-2009"}))
+    assert not est_ancienne(fiche({"annee": "2007-2012"}))
+    assert not est_ancienne(fiche({"annee": "2009 – 2013"}))
+    assert not est_ancienne(fiche({"annee": "de 2009 à 2013"}))
+    assert not est_ancienne(fiche({"annee": "2009/2010"}))
+    # Fin de production
+    assert est_ancienne(fiche(annee_fin="1998"))
+    assert not est_ancienne(fiche(annee_fin="2015"))
+    # Données contradictoires : la plus récente l'emporte
+    assert not est_ancienne(fiche({"annee": "2012"}, annee_fin="1998"))
+    # Pas d'année exploitable : jamais ancien
     assert not est_ancienne(fiche({"annee": "n/a"}))
+    assert not est_ancienne(fiche({"annee": ""}))
+    assert not est_ancienne(fiche({"annee": "21774 lbs"}))
     assert not est_ancienne(fiche())
     # Lancé avant 2010 mais encore au catalogue : reste du neuf.
     assert not est_ancienne(fiche(annee_debut="1995"))
