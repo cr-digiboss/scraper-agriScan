@@ -23,6 +23,7 @@ import json
 import logging
 import re
 from collections import Counter
+from datetime import date
 from urllib.parse import urlparse
 
 from .modele import FicheExtraite
@@ -62,13 +63,21 @@ def _annee(v: str) -> int | None:
 
 SEUIL_ANCIEN = 2010  # avant cette année, une machine n'est plus vendue en neuf
 _ANNEE = re.compile(r"\b(?:19|20)\d{2}\b")
+# « 2005 – aujourd'hui » : la production continue, la période n'a pas de dernière année.
+_EN_COURS = re.compile(r"aujourd|pr[ée]sent|actuel|en cours|à ce jour|today|present|current|ongoing", re.I)
 
 
 def _annees(v: object) -> list[int]:
     """Toutes les années lues dans une valeur : « 1993 », « 2007-2012 », « de 2009 à 2013 »…"""
     if v is None:
         return []
-    return [n for n in (int(m) for m in _ANNEE.findall(str(v))) if 1900 <= n <= 2100]
+    texte = str(v)
+    annees = [n for n in (int(m) for m in _ANNEE.findall(texte)) if 1900 <= n <= 2100]
+    # Production en cours : on compte l'année courante, sinon « 2005 – aujourd'hui »
+    # passerait pour un modèle de 2005.
+    if _EN_COURS.search(texte):
+        annees.append(date.today().year)
+    return annees
 
 
 def est_ancienne(b) -> bool:
